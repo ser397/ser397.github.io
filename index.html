@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You</title>
+    <style>
+        body {
+            background: 
+#ffea4;
+            font-family: 'Comic Sans MS', sans-serif;
+            text-align: center;
+            padding: 40px;
+            color: #ff6a8;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 
+20px;
+            width: 300px;
+            margin: auto;
+            box-shadow: 0 0 20px #ffc0d9;
+            animation: fade 2s ease-in-out;
+        }
+        @keyframes fade {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background:#ff9acb
+            color: white;
+            border: none;
+            border-radius:10px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        .btn:hover {
+            background:#ff7dbb;
+        }
+    </style>
+</head>
+<body>
+        
+    <div class="card">
+        <h1>A cute gift for you</h1>
+        <p>I love you very much</p>
+        <button class="btn" onclick="alert('С 8 марта')">Нажми меня</button>
+    </div>
+</body>
+</html>
